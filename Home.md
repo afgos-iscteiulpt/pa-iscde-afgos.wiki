@@ -1,0 +1,9 @@
+This component was developed for Advanced Programming, a subject in computer engineer Marter's in ISCTE-IUL. It's a componente for a IDE called ISCDE, that will search for tasks written in code comment's if they have a TAG in it (TODO, FIXME and DEBUG), and show it and its information on a table.
+
+[Image]
+
+Double clicking a task will show in the editor where the task is.
+
+This component has an extension point where you can add more Tags for the component to look for. You're also able to change a Tag's description to whatever you might need, and also choose a behaviour to a double click on one or multiple tasks.
+
+[Image]
