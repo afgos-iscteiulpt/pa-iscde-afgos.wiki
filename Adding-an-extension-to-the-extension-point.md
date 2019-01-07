@@ -1,6 +1,6 @@
 # Add a dependency
 
-After creating your plugin, In your "plugin.xml", add a dependency to java "pa.iscde.javaTasks", clicking in tab "dependencies" followed by "Add..." Button.
+After creating your plugin, In your "plugin.xml", add a dependency to java "pa.iscde.javaTasks", clicking in tab "Dependencies" followed by "Add..." Button.
 
 ![](https://user-images.githubusercontent.com/32704292/50797220-f899c980-12cb-11e9-805a-3fc0dc843534.PNG)
 
@@ -22,7 +22,7 @@ Finally, in tab "Extensions", add a new extension, searching for the extension p
 
 ![](https://user-images.githubusercontent.com/32704292/50797235-064f4f00-12cc-11e9-8da4-26951cc99d63.PNG)
 
-In "Extension Element Details", next to TagName, write what Tag you want the plugin to look for. Next to TasksAction, add your previous created class, which you should find after pressing browser.
+In "Extension Element Details", next to "TagName", write what Tag you want the plugin to look for. Next to "TasksAction", add your previous created class, which you should find after pressing browser.
 
 ![](https://user-images.githubusercontent.com/32704292/50797239-08b1a900-12cc-11e9-9a94-c8297c671dbe.PNG)
 
