@@ -2,7 +2,7 @@
 
 After creating your plugin, In your "plugin.xml", add a dependency to java "pa.iscde.javaTasks", clicking in tab "dependency" followed by "Add..." Button.
 
-![]((https://user-images.githubusercontent.com/32704292/50797220-f899c980-12cb-11e9-805a-3fc0dc843534.PNG)
+![](https://user-images.githubusercontent.com/32704292/50797220-f899c980-12cb-11e9-805a-3fc0dc843534.PNG)
 
 Then write "pa.iscde.javaTasks" and press "Add".
 
